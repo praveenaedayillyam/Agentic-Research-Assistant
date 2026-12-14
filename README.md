@@ -2,8 +2,6 @@
 
 Give it one research question. It plans searches, reads web pages, extracts facts, writes a structured report, reviews its own draft, and exports a Word file. It runs entirely on free and open tools.
 
-> Built for the HeyLearn webinar **"Build Your First AI Agent: From Idea to a Working Project"** (12 Dec 2026).
-
 ## What it does
 
 1. **Plan:** the model writes 3 search queries for your question.
