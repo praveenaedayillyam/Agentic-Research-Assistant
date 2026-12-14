@@ -73,6 +73,3 @@ This is a **fixed workflow with a few AI-decided loops**, not a fully autonomous
 - Let the model choose between several tools.
 - Add a rubric the reviewer must check against.
 
-## License
-
-`[MIT / your choice]`
